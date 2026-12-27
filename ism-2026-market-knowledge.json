@@ -1,0 +1,672 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "ism_dry_bulk_freight_review_2026",
+  "title": "ISM 2026 Dry Bulk Freight Market Review — structured chartering knowledge",
+  "source": {
+    "publisher": "International Seaborne Market (ISM)",
+    "document_title": "2026 Dry Bulk Freight Market Review",
+    "publication_date": "2026-12-23",
+    "source_file": "ISM_2026_Dry_Bulk_Freight_Market_Review.pdf",
+    "pages": 8,
+    "source_type": "historical_market_review",
+    "limitations": [
+      "Historical annual/period averages are not live market quotations.",
+      "Route benchmarks depend on vessel size, cargo lot, delivery/redelivery basis, routing and other fixture terms.",
+      "The source does not provide a complete route matrix, vessel-specific operating cost model, or a 2027 forecast.",
+      "Graph-only values should not be treated as exact numeric observations unless explicitly stated in source text."
+    ]
+  },
+  "evidence_labels": {
+    "reported_fact": "Directly stated in the source; retain period, units, route and page.",
+    "derived_calculation": "Arithmetic calculated from source values; store formula and input references.",
+    "ai_recommendation": "Commercial guidance inferred from source facts; not a statement made by ISM.",
+    "live_market_data_required": "Current fixture indications, bunker prices, port status, security terms or vessel-specific inputs are required."
+  },
+  "market_context": [
+    {
+      "id": "CTX-001",
+      "statement": "The report attributes major second-half disruption to Russia-Ukraine maritime conflict and interruption of export flows affecting the Black Sea and Mediterranean.",
+      "risk_tags": [
+        "black_sea_security",
+        "cargo_flow_disruption",
+        "positioning"
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "CTX-002",
+      "statement": "The report describes the Black Sea and eastern Mediterranean as unattractive repositioning areas and notes elevated EWRI rates and crew bonuses.",
+      "risk_tags": [
+        "war_risk",
+        "crew_cost",
+        "repositioning"
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "CTX-003",
+      "statement": "The report describes Persian Gulf shipment disruption and bunker-price increases associated with a Strait of Hormuz blockade scenario.",
+      "risk_tags": [
+        "persian_gulf_security",
+        "bunker_volatility",
+        "route_disruption"
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "CTX-004",
+      "statement": "Higher gas and oil prices supported increased coal demand in Europe and Asia, helping large-tonnage vessel owners.",
+      "risk_tags": [
+        "coal_demand",
+        "panamax",
+        "capesize"
+      ],
+      "source_pages": [
+        1,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "CTX-005",
+      "statement": "Longer routes associated with vessels avoiding the Red Sea and Gulf of Aden, and slower speeds amid higher fuel prices, contributed to longer voyage durations.",
+      "risk_tags": [
+        "red_sea_rerouting",
+        "voyage_duration",
+        "bunker_cost"
+      ],
+      "source_pages": [
+        5
+      ]
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "CST-001",
+      "segment": "coaster_minibulker",
+      "vessel_dwt_range": "5,000-6,000",
+      "route_or_region": "Black Sea and Mediterranean; excluding Ukrainian and Russian port operations for annual growth figure",
+      "metric": "weighted_average_TCE_change",
+      "period": "2026_vs_2025",
+      "change_absolute_usd_per_day": {
+        "min": 500,
+        "max": 550
+      },
+      "change_percent": 17,
+      "unit": "USD/day and percent",
+      "conditions": "First-half reference about USD 4,000/day with short ballast at 20-30% of laden leg.",
+      "source_pages": [
+        2
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "CST-002",
+      "segment": "coaster_minibulker",
+      "vessel_dwt_range": "10,000-12,000",
+      "route_or_region": "Black Sea and Mediterranean; excluding Ukrainian and Russian port operations for annual growth figure",
+      "metric": "weighted_average_TCE_change",
+      "period": "2026_vs_2025",
+      "change_absolute_usd_per_day": {
+        "min": 600,
+        "max": 650
+      },
+      "change_percent": 12,
+      "unit": "USD/day and percent",
+      "conditions": "First-half reference exceeded USD 6,500/day with short ballast at 20-30% of laden leg.",
+      "source_pages": [
+        2
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "CST-003",
+      "segment": "coaster",
+      "vessel_dwt_range": "3,000-5,000",
+      "route": "Lower Baltic to ARA; EU-port operations",
+      "metric": "average_TCE_change",
+      "period": "2026_vs_2025",
+      "change_percent": {
+        "greater_than": 20
+      },
+      "unit": "percent",
+      "source_pages": [
+        2
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "CST-004",
+      "segment": "coaster",
+      "route": "Russian Baltic ports",
+      "metric": "relative_earnings",
+      "period": "2026",
+      "multiple": 1.5,
+      "unit": "at least 1.5x in report's comparison context",
+      "conditions": "Do not infer an exact comparison group beyond the report wording.",
+      "source_pages": [
+        2
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "SBS-001",
+      "segment": "coaster_minibulker",
+      "vessel_or_lot": "5,000-7,000 tonnes",
+      "cargo": [
+        "wheat",
+        "corn"
+      ],
+      "route": "Reni/Izmail to Marmara",
+      "metric": "weighted_average_freight",
+      "period": "2026",
+      "value_usd_per_tonne": {
+        "greater_than": 59
+      },
+      "comparison_2025_usd_per_tonne": 21.5,
+      "comparison_2024_usd_per_tonne": 23,
+      "conditions": "Excludes demurrage.",
+      "source_pages": [
+        3
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "SBS-002",
+      "segment": "coaster_minibulker",
+      "cargo": [
+        "Ukrainian corn"
+      ],
+      "route": "CFR Turkey and CFR Egypt",
+      "metric": "freight_share_of_CFR_price",
+      "period": "2026_Nov_Dec",
+      "value_percent": {
+        "greater_than": 40
+      },
+      "conditions": "Demurrage excluded; report says demurrage could add another 3-4 percentage points.",
+      "source_pages": [
+        3
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "CST-005",
+      "segment": "coaster",
+      "cargo": [
+        "European wheat"
+      ],
+      "route": "Constanta/Varna to Adriatic",
+      "metric": "freight_rate",
+      "period": "2026",
+      "value_usd_per_tonne": {
+        "min": 29.5,
+        "max": 33.5
+      },
+      "comparison_2025_usd_per_tonne": {
+        "min": 22,
+        "max": 26
+      },
+      "source_pages": [
+        3
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "CST-006",
+      "segment": "coaster",
+      "cargo": [
+        "Egyptian urea"
+      ],
+      "route": "Damietta to Spain/Mediterranean",
+      "vessel_or_lot": "5,000-6,000 tonnes",
+      "metric": "freight_share_of_CFR_price",
+      "period": "2026",
+      "value_percent": 6.2,
+      "comparison_2025_percent": 5.9,
+      "conditions": "Average annual CFR Spain price rose from USD 467/t to USD 603/t (+29%).",
+      "source_pages": [
+        4
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "CST-007",
+      "segment": "coaster",
+      "cargo": [
+        "steel products"
+      ],
+      "route": "Nemrut to Ravenna",
+      "vessel_or_lot": "4,000-6,000 tonnes",
+      "metric": "freight_rate",
+      "period": "2026",
+      "value_usd_per_tonne": 29,
+      "comparison_2025_usd_per_tonne": 21.5,
+      "conditions": "Turkish HRC FOB price rose from USD 545/t to USD 605/t (+11%); freight share in CFR North Adriatic price rose from 3.8% to 4.5%.",
+      "source_pages": [
+        3,
+        4
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "HSS-001",
+      "segment": "handysize_supramax",
+      "metric": "average_daily_TCE_change",
+      "period": "2026_vs_2025",
+      "value_percent": {
+        "min": 30,
+        "max": 40
+      },
+      "comparison_2026_vs_2024_percent": {
+        "min": 25,
+        "max": 30
+      },
+      "conditions": "Report attributes growth partly to longer voyages, slower speeds and Red Sea/Gulf of Aden rerouting.",
+      "source_pages": [
+        5
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "HSS-002",
+      "segment": "handysize",
+      "route": "Continent to eastern Mediterranean",
+      "metric": "TCT_rate",
+      "period": "2026",
+      "value_usd_per_day": 17800,
+      "comparison_2025_usd_per_day": 11700,
+      "change_percent": 52,
+      "source_pages": [
+        5
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "HSS-003",
+      "segment": "supramax",
+      "route": "Continent to eastern Mediterranean",
+      "metric": "TCT_rate",
+      "period": "2026",
+      "value_usd_per_day": {
+        "approximately": 24000
+      },
+      "comparison_2025_usd_per_day": 16500,
+      "change_percent": 45,
+      "source_pages": [
+        5
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "HSS-004",
+      "segment": "handysize",
+      "vessel_dwt_range": "32,000-33,000",
+      "route": "Inter-Mediterranean; redelivery Mediterranean",
+      "metric": "TCT_rate",
+      "period": "2026",
+      "value_usd_per_day": 9800,
+      "comparison_2025_usd_per_day": 7300,
+      "conditions": "Delivery passing Canakkale via CVB or Marmara/TBS; normalize precise contractual basis.",
+      "source_pages": [
+        5
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "HSS-005",
+      "segment": "handysize",
+      "vessel_dwt_range": "32,000-33,000",
+      "route": "Inter-Mediterranean round voyage with full ballast leg",
+      "metric": "RV_TCE",
+      "period": "2026",
+      "value_usd_per_day": 7300,
+      "comparison_2025_usd_per_day": 6000,
+      "conditions": "Report estimates this is only 40-50% above OPEX and unlikely to cover capital costs as well.",
+      "source_pages": [
+        5
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "HSS-006",
+      "segment": "supramax_ultramax",
+      "route": "US Gulf or ECSA fronthaul",
+      "metric": "TCT_rate",
+      "period": "2026",
+      "value_usd_per_day": {
+        "min": 25000,
+        "max": 27000
+      },
+      "comparison_2025_usd_per_day": {
+        "min": 20000,
+        "max": 21500
+      },
+      "source_pages": [
+        5
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "HSS-007",
+      "segment": "supramax_ultramax",
+      "route": "Transatlantic round voyage",
+      "metric": "RV_TCE",
+      "period": "2026",
+      "value_usd_per_day": {
+        "min": 20000,
+        "max": 22000
+      },
+      "comparison_2025_usd_per_day": {
+        "min": 16500,
+        "max": 18000
+      },
+      "source_pages": [
+        6
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "HSS-008",
+      "segment": "supramax_ultramax",
+      "route": "Delivery Singapore via Indonesia; redelivery India",
+      "metric": "TCE",
+      "period": "2026",
+      "value_usd_per_day": 22500,
+      "comparison_2025_usd_per_day": 14200,
+      "source_pages": [
+        6
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "HSS-009",
+      "segment": "handysize_supramax",
+      "cargo": [
+        "EU steel scrap, SF 58"
+      ],
+      "route": "ARAG to eastern Mediterranean/Turkey",
+      "vessel_or_lot": "40,000-45,000 tonnes",
+      "metric": "freight_share_of_CFR_price",
+      "period": "2026",
+      "value_percent": 8.7,
+      "comparison_2025_percent": 6.1,
+      "source_pages": [
+        6
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "PAN-001",
+      "segment": "panamax_kamsarmax",
+      "route": "APS ECSA or US Gulf fronthaul",
+      "metric": "TCT_rate",
+      "period": "2026",
+      "value_usd_per_day": 35200,
+      "comparison_2025_usd_per_day": 22700,
+      "source_pages": [
+        7
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "PAN-002",
+      "segment": "panamax_kamsarmax",
+      "route": "Transatlantic round voyage",
+      "metric": "RV_TCE",
+      "period": "2026",
+      "value_usd_per_day": 16900,
+      "comparison_2025_usd_per_day": 13500,
+      "source_pages": [
+        7
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "PAN-003",
+      "segment": "panamax_kamsarmax",
+      "route": "Asia round voyage",
+      "metric": "RV_TCE",
+      "period": "2026",
+      "value_usd_per_day": 14800,
+      "comparison_2025_usd_per_day": 10900,
+      "source_pages": [
+        7
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "PAN-004",
+      "segment": "panamax_kamsarmax",
+      "route": "US Gulf to South China",
+      "cargo": [
+        "grain"
+      ],
+      "vessel_or_lot": "60,000-67,000 tonnes",
+      "metric": "freight_rate",
+      "period": "2026",
+      "value_usd_per_tonne": 65,
+      "comparison_2025_usd_per_tonne": 48,
+      "source_pages": [
+        7
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "PAN-005",
+      "segment": "panamax_kamsarmax",
+      "route": "Brazil to China",
+      "cargo": [
+        "grain",
+        "soybeans"
+      ],
+      "metric": "freight_rate",
+      "period": "2026",
+      "value_usd_per_tonne": 51,
+      "comparison_2025_usd_per_tonne": 36,
+      "source_pages": [
+        7
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "PAN-006",
+      "segment": "panamax_kamsarmax",
+      "cargo": [
+        "US corn"
+      ],
+      "route": "CFR China",
+      "metric": "freight_share_of_CFR_price",
+      "period": "2026",
+      "value_percent": 22,
+      "comparison_2025_percent": 19,
+      "source_pages": [
+        7
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "PAN-007",
+      "segment": "panamax_kamsarmax",
+      "cargo": [
+        "Brazilian soybeans"
+      ],
+      "route": "CFR China",
+      "metric": "freight_share_of_CFR_price",
+      "period": "2026",
+      "value_percent": 11,
+      "comparison_2025_percent": 8.6,
+      "source_pages": [
+        7
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "PAN-008",
+      "segment": "panamax_kamsarmax",
+      "cargo": [
+        "Indonesian coal"
+      ],
+      "route": "South Kalimantan to east coast India",
+      "vessel_or_lot": "70,000 tonnes",
+      "metric": "freight_share_of_CFR_price",
+      "period": "2026",
+      "value_percent": {
+        "min": 9.7,
+        "max": 10
+      },
+      "conditions": "Report says share was broadly unchanged as coal prices rose substantially.",
+      "source_pages": [
+        7
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "CAPE-001",
+      "segment": "capesize",
+      "metric": "average_daily_TCE",
+      "period": "2026",
+      "value_usd_per_day": 36000,
+      "conditions": "Report characterizes 2026 as arguably the strongest year for owners in the past decade.",
+      "source_pages": [
+        8
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "CAPE-002",
+      "segment": "capesize",
+      "cargo": [
+        "iron ore"
+      ],
+      "route": "Tubarao to Qingdao",
+      "metric": "freight_rate",
+      "period": "2026",
+      "value_usd_per_tonne": 32.5,
+      "comparison_2025_usd_per_tonne": 21.7,
+      "conditions": "CIF China iron ore price declined from USD 102/t to USD 99.6/t; freight share rose from 21% to 33%.",
+      "source_pages": [
+        8
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "CAPE-003",
+      "segment": "capesize",
+      "cargo": [
+        "Australian iron ore"
+      ],
+      "route": "CIF China",
+      "metric": "freight_share_of_CIF_price",
+      "period": "2026",
+      "value_percent": 13.1,
+      "comparison_2025_percent": 8.8,
+      "source_pages": [
+        8
+      ],
+      "evidence_label": "reported_fact"
+    },
+    {
+      "id": "CAPE-004",
+      "segment": "capesize",
+      "cargo": [
+        "Colombian coal"
+      ],
+      "route": "Drummond to Iskenderun",
+      "vessel_or_lot": "160,000 tonnes",
+      "metric": "freight_share_of_CIF_price",
+      "period": "2026",
+      "value_percent": 18,
+      "comparison_2025_percent": 15,
+      "comparison_2024_percent": 13,
+      "source_pages": [
+        8
+      ],
+      "evidence_label": "reported_fact"
+    }
+  ],
+  "commercial_rules": [
+    {
+      "id": "RULE-001",
+      "priority": "critical",
+      "trigger": "Black Sea, eastern Mediterranean, Ukrainian/Russian ports, or Persian Gulf exposure",
+      "action": "Require current voyage-specific security, war-risk premium, crew bonus, insurance, port status, and charterparty allocation checks before quoting or fixing.",
+      "evidence_label": "ai_recommendation",
+      "basis_source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "RULE-002",
+      "priority": "high",
+      "trigger": "Historical benchmark is being used to quote a current fixture",
+      "action": "Display benchmark with its period and route basis, but mark current market rate unknown until fresh fixture/broker indications are entered.",
+      "evidence_label": "ai_recommendation"
+    },
+    {
+      "id": "RULE-003",
+      "priority": "high",
+      "trigger": "Freight share of CFR/CIF value is elevated or rising",
+      "action": "Calculate delivered cargo economics including freight, demurrage exposure, port costs, insurance, financing/time costs, and bunker/route adjustments; flag cargo margin sensitivity.",
+      "evidence_label": "ai_recommendation",
+      "basis_source_pages": [
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "RULE-004",
+      "priority": "high",
+      "trigger": "TCT or voyage offers are compared across routes",
+      "action": "Normalize vessel size, delivery/redelivery, ballast leg, laden distance, speed/consumption, bunker price, canal/routing assumptions, commission, port costs, and voyage duration before ranking offers.",
+      "evidence_label": "ai_recommendation"
+    },
+    {
+      "id": "RULE-005",
+      "priority": "high",
+      "trigger": "TCE is used as an owner-profitability proxy",
+      "action": "Calculate net TCE from voyage revenue less voyage expenses divided by total voyage days; separately compare with OPEX, capital costs, off-hire allowance, and risk reserve. Do not equate gross freight with TCE.",
+      "evidence_label": "ai_recommendation"
+    },
+    {
+      "id": "RULE-006",
+      "priority": "medium",
+      "trigger": "A high-risk route offers an apparent premium",
+      "action": "Compare risk-adjusted expected net earnings against safer alternative employment; a premium alone does not establish superior profitability.",
+      "evidence_label": "ai_recommendation",
+      "basis_source_pages": [
+        1,
+        2
+      ]
+    }
+  ],
+  "decision_output_contract": {
+    "required_fields": [
+      "recommendation",
+      "evidence_label",
+      "source_period",
+      "source_page",
+      "route_and_vessel_basis",
+      "benchmark_comparison",
+      "assumptions",
+      "missing_live_inputs",
+      "risk_flags",
+      "confidence"
+    ],
+    "prohibited_behaviors": [
+      "Do not invent a current freight indication from annual historical averages.",
+      "Do not merge TCE, TCT hire, and voyage freight per tonne as if they were equivalent metrics.",
+      "Do not rank trades on headline hire without accounting for ballast, voyage duration, bunker, port costs, commissions, and security exposure.",
+      "Do not present AI recommendations as claims made by ISM."
+    ]
+  }
+}
